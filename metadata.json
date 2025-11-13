@@ -1,0 +1,7 @@
+{
+  "name": "Speech Coach",
+  "description": "An AI-powered speech coach that provides random topics, transcribes your one-minute speech, and gives detailed feedback for improvement.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
